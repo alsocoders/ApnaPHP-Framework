@@ -10,6 +10,7 @@ use Symfony\Component\Console\Style\SymfonyStyle;
 use ApnaPHP\Console\Commands\ServeCommand;
 use ApnaPHP\Console\Commands\MakeModelCommand;
 use ApnaPHP\Console\Commands\MakeRouteCommand;
+use ApnaPHP\Console\Commands\MakePageCommand;
 use ApnaPHP\Console\Commands\MakeMiddlewareCommand;
 use ApnaPHP\Console\Commands\MakeMigrationCommand;
 use ApnaPHP\Console\Commands\RoutesCommand;
@@ -41,6 +42,7 @@ class CLI
     $this->application->add(new ServeCommand());
     $this->application->add(new MakeModelCommand());
     $this->application->add(new MakeRouteCommand());
+    $this->application->add(new MakePageCommand());
     $this->application->add(new MakeMiddlewareCommand());
     $this->application->add(new MakeMigrationCommand());
     $this->application->add(new RoutesCommand());
@@ -96,7 +98,8 @@ class CLI
     $commands = [
       'serve' => 'Start the development server',
       'routes' => 'List all available routes',
-      'make:route <name>' => 'Create a new route file',
+      'make:route <name>' => 'Create a new API route',
+      'make:page <name>' => 'Create a new page route',
       'make:model <name>' => 'Create a new model file',
       'make:middleware <name>' => 'Create a new middleware file',
       'make:migration <name>' => 'Create a new migration file',
@@ -112,16 +115,19 @@ class CLI
     echo "\033[36m📚 Quick Start Guide\033[0m\n";
     echo "--------------------\n";
     echo "\n";
-    echo "1. \033[33mCreate your first route:\033[0m\n";
-    echo "   \033[32mphp apna make:route hello\033[0m\n";
+    echo "1. \033[33mCreate your first page:\033[0m\n";
+    echo "   \033[32mphp apna make:page about\033[0m\n";
     echo "\n";
-    echo "2. \033[33mStart the development server:\033[0m\n";
+    echo "2. \033[33mCreate an API route:\033[0m\n";
+    echo "   \033[32mphp apna make:route users\033[0m\n";
+    echo "\n";
+    echo "3. \033[33mStart the development server:\033[0m\n";
     echo "   \033[32mphp apna serve\033[0m\n";
     echo "\n";
-    echo "3. \033[33mView all routes:\033[0m\n";
+    echo "4. \033[33mView all routes:\033[0m\n";
     echo "   \033[32mphp apna routes\033[0m\n";
     echo "\n";
-    echo "4. \033[33mCreate a model:\033[0m\n";
+    echo "5. \033[33mCreate a model:\033[0m\n";
     echo "   \033[32mphp apna make:model User\033[0m\n";
 
     echo "\n";
@@ -171,7 +177,7 @@ class CLI
     echo "\033[33mAPI Routes (route.apna.php):\033[0m\n";
     echo "  • Handle GET/POST/PUT/DELETE requests\n";
     echo "  • Return JSON responses\n";
-    echo "  • Support method-based handlers (handleGET, handlePOST, etc.)\n";
+    echo "  • Support method-based handlers (GET, POST, PUT, DELETE)\n";
     echo "\n";
     echo "\033[33mMiddleware (middleware.apna.php):\033[0m\n";
     echo "  • Apply to directory and subdirectories\n";
@@ -182,10 +188,10 @@ class CLI
     echo "\033[36m📖 Documentation & Support\033[0m\n";
     echo "--------------------------\n";
     echo "\n";
-    echo "\033[33m📖 Documentation:\033[0m https://github.com/alsocoder/apnaphp\n";
-    echo "\033[33m🐛 Issues:\033[0m https://github.com/alsocoder/apnaphp/issues\n";
-    echo "\033[33m💬 Discussions:\033[0m https://github.com/alsocoder/apnaphp/discussions\n";
-    echo "\033[33m⭐ Star us:\033[0m https://github.com/alsocoder/apnaphp\n";
+    echo "\033[33m📖 Documentation:\033[0m https://docs.apnaphp.com\n";
+    echo "\033[33m🐛 Issues:\033[0m https://github.com/alsocoders/ApnaPHP-Framework/issues\n";
+    echo "\033[33m💬 Discussions:\033[0m https://github.com/alsocoders/ApnaPHP-Framework/discussions\n";
+    echo "\033[33m🌐 Website:\033[0m https://apnaphp.com\n";
   }
 
   /**

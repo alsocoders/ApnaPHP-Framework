@@ -11,10 +11,11 @@
     "nextjs",
     "file-based-routing"
   ],
-  "homepage": "https://github.com/alsocoders/apnaphp",
+  "homepage": "https://apnaphp.com",
   "support": {
-    "issues": "https://github.com/alsocoders/apnaphp/issues",
-    "source": "https://github.com/alsocoders/apnaphp"
+    "issues": "https://github.com/alsocoders/ApnaPHP-Framework/issues",
+    "source": "https://github.com/alsocoders/ApnaPHP-Framework",
+    "docs": "https://docs.apnaphp.com"
   },
   "autoload": {
     "psr-4": {

@@ -57,16 +57,11 @@ class ServeCommand extends Command
     if ($port != $requestedPort) {
       $io->warning("Port {$requestedPort} is in use, using port {$port} instead.");
     }
-
-    $io->success("🚀 Starting ApnaPHP development server...");
-    $io->info("📍 Server running at: http://{$host}:{$port}");
-    $io->info("📁 Document root: " . realpath($public));
-    $io->info("🛑 Press Ctrl+C to stop the server");
+    $io->info("Server running at: http://{$host}:{$port}");
     $io->newLine();
 
     // Start the PHP development server
     $command = "php -S {$host}:{$port} -t \"{$public}\"";
-    $io->text("🔧 Running: {$command}");
     $io->newLine();
 
     // Execute the server command

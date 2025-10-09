@@ -27,8 +27,9 @@ class VersionCommand extends Command
     $this->text("");
 
     $this->info("🚀 ApnaPHP Framework v1.0.0");
-    $this->info("📖 Documentation: https://github.com/alsocoder/apnaphp");
-    $this->info("🐛 Issues: https://github.com/alsocoder/apnaphp/issues");
+    $this->info("📖 Documentation: https://docs.apnaphp.com");
+    $this->info("🐛 Issues: https://github.com/alsocoders/ApnaPHP-Framework/issues");
+    $this->info("🌐 Website: https://apnaphp.com");
     $this->text("");
 
     $this->info("🚀 Features:");

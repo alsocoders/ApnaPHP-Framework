@@ -423,7 +423,7 @@ class ErrorBoundary
     echo "<path fill-rule='evenodd' clip-rule='evenodd' d='M2.406.438c-.845 0-1.531.685-1.531 1.53v6.563c0 .846.686 1.531 1.531 1.531H3.937V8.75H2.406a.219.219 0 0 1-.219-.219V1.97c0-.121.098-.219.22-.219h4.812c.12 0 .218.098.218.219v.656H8.75v-.656c0-.846-.686-1.532-1.531-1.532H2.406zm4.375 3.5c-.845 0-1.531.685-1.531 1.53v6.563c0 .846.686 1.531 1.531 1.531h4.813c.845 0 1.531-.685 1.531-1.53V5.468c0-.846-.686-1.532-1.531-1.532H6.78zm-.218 1.53c0-.12.097-.218.218-.218h4.813c.12 0 .219.098.219.219v6.562c0 .121-.098.219-.22.219H6.782a.219.219 0 0 1-.218-.219V5.47z' fill='currentColor'></path>";
     echo "</svg>";
     echo "</button>";
-    echo "<a class='docs-link-button' href='https://github.com/alsocoder/apnaphp' target='_blank' rel='noopener noreferrer' title='Go to documentation' aria-label='Go to documentation'>";
+    echo "<a class='docs-link-button' href='https://docs.apnaphp.com' target='_blank' rel='noopener noreferrer' title='Go to documentation' aria-label='Go to documentation'>";
     echo "<svg width='14' height='14' viewBox='0 0 14 14' fill='none' xmlns='http://www.w3.org/2000/svg'>";
     echo "<path fill-rule='evenodd' clip-rule='evenodd' d='M0 .875h4.375C5.448.875 6.401 1.39 7 2.187A3.276 3.276 0 0 1 9.625.875H14v11.156H9.4c-.522 0-1.023.208-1.392.577l-.544.543h-.928l-.544-.543c-.369-.37-.87-.577-1.392-.577H0V.875zm6.344 3.281a1.969 1.969 0 0 0-1.969-1.968H1.312v8.53H4.6c.622 0 1.225.177 1.744.502V4.156zm1.312 7.064V4.156c0-1.087.882-1.968 1.969-1.968h3.063v8.53H9.4c-.622 0-1.225.177-1.744.502z' fill='currentColor'></path>";
     echo "</svg>";
@@ -1287,7 +1287,7 @@ class ErrorBoundary
           }
           
           function openDocs() {
-            window.open('https://github.com/alsocoder/apnaphp', '_blank');
+            window.open('https://docs.apnaphp.com', '_blank');
           }
           
           // Handle URL parameter for error navigation on page load

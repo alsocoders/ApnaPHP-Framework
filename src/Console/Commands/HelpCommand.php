@@ -38,7 +38,8 @@ class HelpCommand extends Command
     $commands = [
       'serve' => 'Start the development server',
       'routes' => 'List all available routes',
-      'make:route <name>' => 'Create a new route file',
+      'make:route <name>' => 'Create a new API route',
+      'make:page <name>' => 'Create a new page route',
       'make:model <name>' => 'Create a new model file',
       'make:middleware <name>' => 'Create a new middleware file',
       'make:migration <name>' => 'Create a new migration file',
@@ -53,19 +54,23 @@ class HelpCommand extends Command
     $io->newLine();
     $io->section('<info>📚 Quick Start Guide</info>');
 
-    $io->text('1. <comment>Create your first route:</comment>');
-    $io->text('   <info>php apna make:route hello</info>');
+    $io->text('1. <comment>Create your first page:</comment>');
+    $io->text('   <info>php apna make:page about</info>');
     $io->newLine();
 
-    $io->text('2. <comment>Start the development server:</comment>');
+    $io->text('2. <comment>Create an API route:</comment>');
+    $io->text('   <info>php apna make:route users</info>');
+    $io->newLine();
+
+    $io->text('3. <comment>Start the development server:</comment>');
     $io->text('   <info>php apna serve</info>');
     $io->newLine();
 
-    $io->text('3. <comment>View all routes:</comment>');
+    $io->text('4. <comment>View all routes:</comment>');
     $io->text('   <info>php apna routes</info>');
     $io->newLine();
 
-    $io->text('4. <comment>Create a model:</comment>');
+    $io->text('5. <comment>Create a model:</comment>');
     $io->text('   <info>php apna make:model User</info>');
 
     $io->newLine();
@@ -114,7 +119,7 @@ class HelpCommand extends Command
     $io->text('<comment>API Routes (route.apna.php):</comment>');
     $io->text('  • Handle GET/POST/PUT/DELETE requests');
     $io->text('  • Return JSON responses');
-    $io->text('  • Support method-based handlers (handleGET, handlePOST, etc.)');
+    $io->text('  • Support method-based handlers (GET, POST, PUT, DELETE)');
     $io->newLine();
 
     $io->text('<comment>Middleware (middleware.apna.php):</comment>');
@@ -125,10 +130,10 @@ class HelpCommand extends Command
     $io->newLine();
     $io->section('<info>📖 Documentation & Support</info>');
 
-    $io->text('<comment>📖 Documentation:</comment> https://github.com/alsocoder/apnaphp');
-    $io->text('<comment>🐛 Issues:</comment> https://github.com/alsocoder/apnaphp/issues');
-    $io->text('<comment>💬 Discussions:</comment> https://github.com/alsocoder/apnaphp/discussions');
-    $io->text('<comment>⭐ Star us:</comment> https://github.com/alsocoder/apnaphp');
+    $io->text('<comment>📖 Documentation:</comment> https://docs.apnaphp.com');
+    $io->text('<comment>🐛 Issues:</comment> https://github.com/alsocoders/ApnaPHP-Framework/issues');
+    $io->text('<comment>💬 Discussions:</comment> https://github.com/alsocoders/ApnaPHP-Framework/discussions');
+    $io->text('<comment>🌐 Website:</comment> https://apnaphp.com');
 
     return Command::SUCCESS;
   }

@@ -1,8 +1,9 @@
 # ApnaPHP Framework
 
-[![Latest Version](https://img.shields.io/packagist/v/alsocoder/apnaphp.svg)](https://packagist.org/packages/alsocoder/apnaphp)
-[![License](https://img.shields.io/packagist/l/alsocoder/apnaphp.svg)](https://packagist.org/packages/alsocoder/apnaphp)
-[![PHP Version](https://img.shields.io/packagist/php-v/alsocoder/apnaphp.svg)](https://packagist.org/packages/alsocoder/apnaphp)
+[![Latest Version](https://apnaphp.com/apnaphp.png)](https://packagist.org/packages/alsocoder/apnaphp-framework)
+[![License](https://apnaphp.com/apnaphp.png)](https://packagist.org/packages/alsocoder/apnaphp-framework)
+[![PHP Version](https://apnaphp.com/apnaphp.png)](https://packagist.org/packages/alsocoder/apnaphp-framework)
+[![Website](https://apnaphp.com/apnaphp.png)](https://apnaphp.com)
 
 A modern PHP framework inspired by Next.js App Router and Laravel, featuring file-based routing, Laravel-like ORM, and multiple database support.
 
@@ -95,20 +96,51 @@ Create routes by adding `.apna.php` files:
 ```php
 <?php
 
+namespace App\Api\Users;
+
 use ApnaPHP\Routing\Request;
 use ApnaPHP\Routing\Response;
+use App\Models\User;
 
 class UsersHandler
 {
     public function GET(Request $request)
     {
-        return Response::json(['users' => User::all()]);
+        return Response::json([
+            'success' => true,
+            'users' => User::all()
+        ]);
     }
     
     public function POST(Request $request)
     {
         $user = User::create($request->all());
-        return Response::json($user, 201);
+        return Response::json([
+            'success' => true,
+            'user' => $user
+        ], 201);
+    }
+    
+    public function PUT(Request $request)
+    {
+        $id = $request->param('id');
+        $user = User::find($id);
+        $user->update($request->all());
+        return Response::json([
+            'success' => true,
+            'user' => $user
+        ]);
+    }
+    
+    public function DELETE(Request $request)
+    {
+        $id = $request->param('id');
+        $user = User::find($id);
+        $user->delete();
+        return Response::json([
+            'success' => true,
+            'message' => 'User deleted successfully'
+        ]);
     }
 }
 ```
@@ -231,8 +263,17 @@ DB_DATABASE=storage/database/database.sqlite
 # Start development server
 php apna serve
 
+# Create new page
+php apna make:page about
+
+# Create new API route
+php apna make:route users
+
 # Create new model
 php apna make:model Post
+
+# Create new middleware
+php apna make:middleware AuthMiddleware
 
 # Create new migration
 php apna make:migration create_posts_table
@@ -242,6 +283,9 @@ php apna routes
 
 # Show version
 php apna --version
+
+# Show help
+php apna help
 ```
 
 ## 🔧 Configuration
@@ -300,11 +344,11 @@ composer cs-check
 
 ## 📚 Documentation
 
-- [Installation Guide](docs/installation.md)
-- [Routing Guide](docs/routing.md)
-- [Database Guide](docs/database.md)
-- [Model Guide](docs/models.md)
-- [API Reference](docs/api.md)
+- [Installation Guide](https://docs.apnaphp.com/installation)
+- [Routing Guide](https://docs.apnaphp.com/routing)
+- [Database Guide](https://docs.apnaphp.com/database)
+- [Model Guide](https://docs.apnaphp.com/models)
+- [API Reference](https://docs.apnaphp.com/api)
 
 ## 🤝 Contributing
 
@@ -326,9 +370,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- 📧 Email: support@apnaphp.com
-- 🐛 Issues: [GitHub Issues](https://github.com/alsocoders/apnaphp/issues)
-- 📖 Documentation: [GitHub Wiki](https://github.com/alsocoders/apnaphp/wiki)
+- 🌐 Website: [apnaphp.com](https://apnaphp.com)
+- 📖 Documentation: [docs.apnaphp.com](https://docs.apnaphp.com)
+- 📚 Learn: [learn.apnaphp.com](https://learn.apnaphp.com)
+- 🐛 Issues: [GitHub Issues](https://github.com/alsocoders/ApnaPHP-Framework/issues)
+- 💬 Discussions: [GitHub Discussions](https://github.com/alsocoders/ApnaPHP-Framework/discussions)
+- 📧 Email: support@alsocoder.com
 
 ---
 
