@@ -1,9 +1,6 @@
 # ApnaPHP Framework
 
-[![Latest Version](https://apnaphp.com/apnaphp.png)](https://packagist.org/packages/alsocoder/apnaphp-framework)
-[![License](https://apnaphp.com/apnaphp.png)](https://packagist.org/packages/alsocoder/apnaphp-framework)
-[![PHP Version](https://apnaphp.com/apnaphp.png)](https://packagist.org/packages/alsocoder/apnaphp-framework)
-[![Website](https://apnaphp.com/apnaphp.png)](https://apnaphp.com)
+[![Latest Version](https://apnaphp.com/apnaphp.png)](https://apnaphp.com)
 
 A modern PHP framework inspired by Next.js App Router and Laravel, featuring file-based routing, Laravel-like ORM, and multiple database support.
 
