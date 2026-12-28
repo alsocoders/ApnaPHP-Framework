@@ -38,6 +38,7 @@ ApnaPHP (Publish) is a local Also Coder / client project backed up to GitHub rep
 - `Framework Website/` — directory
 - `src/` — directory
 - `templates/` — directory
+- `README.md` — file
 
 ## Main features and modules
 
