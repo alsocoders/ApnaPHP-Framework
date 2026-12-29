@@ -105,3 +105,30 @@ Obj/
 
 # Nested separate projects
 ApnaPHP With Boilerplate/
+
+# Added by local GitHub backup finish
+*session*.json
+storage/gdrive_token.json
+storage/gdrive_client_secret.json
+storage/*_session.json
+storage/*cookie*
+storage/*pending*
+storage/app_state*.json
+storage/signal_keys/
+storage/gemini_cookie_cache/
+storage/*.json
+storage/**/*.json
+storage/messages/
+storage/backup_relink*/
+storage/media_cache/
+scratch/chrome*/
+scratch/chrome_test_login/
+scratch/chrome_test_new_acc/
+scratch/whatsapp_chrome_data/
+scratch/**/Default/
+scratch/**/Cookies
+scratch/**/Login Data
+scratch/active_session_backup.json
+scratch/jio_sessions.json
+scratch/customer_sessions.json
+tmp_ppb/
